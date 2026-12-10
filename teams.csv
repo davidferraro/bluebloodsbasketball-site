@@ -1,0 +1,256 @@
+1,1,Ivy League, low, Vermont, UVM, VERM, #154734, #ffffff, Small, Arts, Average, NE,3
+2,1,Ivy League, low, Boston, BU, BOSTON, #CC0000, #000000, Average, Engineering, Party, NE,0
+3,1,Ivy League, low, Massachusetts, M, MASS, #572932, #ffffff, Large, Arts, Average, NE,2
+4,1,Ivy League, low, Harvard, HV, HARV, #A41034, #ffffff, Small, Engineering, High, NE,1
+5,1,Ivy League, low, Princeton, PR, PRINCE, #FF671F, #000000, Small, Arts, High, NE,0
+6,1,Ivy League, low, Northeastern, NE, NRTHEST, #D41B2C, #ffffff, Average, Engineering, Average, NE,0
+7,1,Ivy League, low, Cornell, CRN, CORNL, #5E3920, #ffffff, Average, Arts, High, NE,0
+8,1,Ivy League, low, Yale, YL, YALE, #00356B, #ffffff, Small, Arts, Party, NE,0
+9,2,Big East, power, Villanova, V, NOVA, #00205B, #13B5EA, Average, Religious, Average, MA,25
+10,2,Big East, power, Connecticut, C, UCONN, #000E2F, #ffffff, Large, Engineering, Average, MA,20
+11,2,Big East, power, Pittsburgh, PITT, PITT, #003594, #FFB81C, Large, Arts, Average, MA,15
+12,2,Big East, power, Providence, PR, PROV, #8A8D8F, #000000, Small, Religious, Party, NE,3
+13,2,Big East, power, Seton Hall, SH, SETON H, #004488, #ffffff, Small, Religious, Party, MA,1
+14,2,Big East, power, Syracuse, SYR, SYR, #F76900, #ffffff, Average, Arts, Average, NE,18
+15,2,Big East, power, Boston College, BC, BC, #98002E, #ffffff, Average, Religious, High, NE,2
+16,2,Big East, power, Georgetown, GU, GTOWN, #041E42, #8D817B, Average, Religious, Party, MA,17
+17,3,Northeastern, low, Albany, AL, ALB, #461660, #ffffff, Average, Engineering, Party, NE,0
+18,3,Northeastern, low, Siena, SI, SIENA, #FFC72C, #000000, Small, Arts, Average, NE,0
+19,3,Northeastern, low, Buffalo, UB, BUFF, #005BBB, #ffffff, Large, Engineering, Average, NE,4
+20,3,Northeastern, low, Iona, IO, IONA, #6F2C3F, #ffffff, Small, Religious, Party, NE,0
+21,3,Northeastern, low, St. Bonaventure, STB, STBONNY, #54261A, #ffffff, Small, Religious, Average, NE,0
+22,3,Northeastern, low, Colgate, CLG, COLGATE, #821019, #C8C7C7, Small, Arts, High, NE,0
+23,3,Northeastern, low, Marist, MAR, MARIST, #C8102E, #ffffff, Average, Religious, Average, NE,0
+24,3,Northeastern, low, Niagara, NI, NIAG, #582C83, #ffffff, Small, Arts, Party, NE,0
+25,4,MAAC, low, Manhattan, MH, MANH, #00703C, #ffffff, Small, Arts, Average, NE,0
+26,4,MAAC, low, Wagner, W, WAGNER, #004331, #ffffff, Small, Religious, Party, NE,0
+27,4,MAAC, low, St. John's, STJ, STJOHNS, #BA0C2F, #000000, Large, Religious, Party, NE,0
+28,4,MAAC, low, Hofstra, HO, HOFSTRA, #FEB612, #000000, Average, Religious, Average, NE,0
+29,4,MAAC, low, Fordham, FH, FORDHAM, #860038, #ffffff, Average, Arts, Average, NE,0
+30,4,MAAC, low, Stony Brook, SB, STONY B, #16243E, #ffffff, Large, Arts, Party, NE,0
+31,4,MAAC, low, Long Island, LUI, LONG ISL, #FFC72C, #ffffff, Average, Arts, Party, NE,0
+32,4,MAAC, low, Columbia, CU, COLUMB, #9BCBEB, #ffffff, Average, Engineering, High, NE,0
+33,5,Conference USA, mid, UAB, UAB, UAB, #006341, #ffffff, Average, Arts, Party, SE,5
+34,5,Conference USA, mid, Mississippi St, MST, MISS ST, #660000, #ffffff, Large, Arts, High, SE,5
+35,5,Conference USA, mid, Clemson, CL, CLEM, #F56600, #ffffff, Large, Engineering, Average, SE,7
+36,5,Conference USA, mid, UCF, UCF, UCF, #FFC904, #000000, Large, Arts, Party, SE,5
+37,5,Conference USA, mid, Louisiana Tech, LT, LA TECH, #002F8B, #000000, Average, Engineering, Average, SE,1
+38,5,Conference USA, mid, South Alabama, SA, SO BAMA, #00205B, #ffffff, Average, Arts, Party, SE,0
+39,5,Conference USA, mid, Jacksonville St, JS, JACK ST, #D7A22A, #000000, Average, Arts, Party, SE,0
+40,5,Conference USA, mid, Ole Miss, MS, OLE MISS, #CE1126, #14213D, Large, Arts, Average, SE,8
+41,6,Southern, low, Vanderbilt, VDY, VANDY, #866D4B, #000000, Average, Religious, High, SE,5
+42,6,Southern, low, Middle Tenn, MT, MID TENN, #0066CC, #000000, Large, Arts, Average, SE,0
+43,6,Southern, low, Western Ky, WK, WEST KY, #C60C30, #000000, Average, Engineering, Party, MA,1
+44,6,Southern, low, Georgia Tech, GT, GA TECH, #003057, #B3A369, Large, Engineering, High, SE,3
+45,6,Southern, low, Ga Southern, GS, GA SO, #011E41, #ffffff, Large, Arts, Average, SE,0
+46,6,Southern, low, UNC Greensboro, GR, UNC GRN, #FFB71B, #000000, Average, Arts, Average, MA,0
+47,6,Southern, low, ETSU, ETSU, ETSU, #041E42, #ffffff, Average, Engineering, Party, SE,0
+48,6,Southern, low, Chatanooga, CH, CHATA, #E0AA0F, #ffffff, Average, Arts, Party, SE,0
+49,7,Atlantic Coast, power, Miami, MIA, MIAMI, #F47321, #ffffff, Large, Arts, Party, SE,8
+50,7,Atlantic Coast, power, Duke, DU, DUKE, #003087, #ffffff, Small, Engineering, High, SE,33
+51,7,Atlantic Coast, power, North Carolina, UNC, UNC, #7BAFD4, #ffffff, Large, Engineering, High, SE,34
+52,7,Atlantic Coast, power, Wake Forest, WF, WAKE, #9E7E38, #000000, Small, Religious, High, SE,5
+53,7,Atlantic Coast, power, Florida St, FSU, FLA ST, #782F40, #CEB888, Large, Arts, Party, SE,8
+54,7,Atlantic Coast, power, Virginia, V, VA, #F84C1E, #ffffff, Large, Arts, Average, MA,16
+55,7,Atlantic Coast, power, Louisville, UL, LOUSV, #AD0000, #000000, Average, Arts, Average, MA,25
+56,7,Atlantic Coast, power, NC State, NCS, NC STATE, #CC0000, #000000, Large, Arts, Party, SE,9
+57,8,Southeastern, power, Auburn, AU, AUBURN, #E87722, #000000, Average, Religious, Average, SE,9
+58,8,Southeastern, power, Kentucky, UK, KENTUCKY, #0033A0, #ffffff, Large, Arts, Party, MA,35
+59,8,Southeastern, power, LSU, LSU, LSU, #FDD023, #461D7C, Large, Engineering, Party, SE,7
+60,8,Southeastern, power, Tennessee, UT, TENN, #FF8200, #ffffff, Large, Engineering, Average, SE,8
+61,8,Southeastern, power, Alabama, UA, BAMA, #9E1B32, #ffffff, Large, Arts, Party, SE,7
+62,8,Southeastern, power, Florida, F, FLORIDA, #FA4616, #0021A5, Large, Arts, Party, SE,27
+63,8,Southeastern, power, South Carolina, SC, SO CAR, #73000A, #000000, Large, Arts, Average, SE,1
+64,8,Southeastern, power, Georgia, G, UGA, #BA0C2F, #000000, Large, Engineering, Average, SE,3
+65,14,Pacific-12, power, Washington, UW, WASH, #4b2e83, #ffffff, Large, Engineering, Average, NW,5
+66,14,Pacific-12, power, Arizona, A, ARI, #AB0520, #002147, Large, Arts, Party, SW,20
+67,14,Pacific-12, power, Washington St, WSU, WASH ST, #981E32, #ffffff, Large, Engineering, Party, NW,1
+68,14,Pacific-12, power, UCLA, UCLA, UCLA, #3284BF, #FFE800, Large, Arts, High, SW,28
+69,14,Pacific-12, power, Oregon, OU, OREG, #154733, #FBE021, Large, Arts, Party, NW,5
+70,14,Pacific-12, power, Southern Cal, USC, USC, #FFCC00, #000000, Large, Arts, Party, SW,8
+71,14,Pacific-12, power, California, CAL, CALI, #003262, #ffffff, Large, Engineering, Average, NW,2
+72,14,Pacific-12, power, Stanford, S, STAN, #8C1515, #ffffff, Average, Engineering, High, NW,10
+73,10,West Coast, mid, Gonzaga, ZAGS, ZAGS, #041E42, #ffffff, Small, Religious, Average, NW,23
+74,10,West Coast, mid, Saint Mary's, SM, STMARY, #D80024, #ffffff, Small, Religious, Average, NW,4
+75,10,West Coast, mid, BYU, BYU, BYU, #0062B8, #ffffff, Large, Religious, Average, NW,5
+76,10,West Coast, mid, Loyola Marymount, LMU, LMU, #B62B3A, #000000, Average, Religious, Average, SW,0
+77,10,West Coast, mid, Santa Clara, SC, SANTA C, #862633, #ffffff, Average, Religious, High, SW,0
+78,10,West Coast, mid, San Francisco, USF, SANFRAN, #00543C, #ffffff, Average, Arts, Party, NW,0
+79,10,West Coast, mid, Portland, UP, PORT, #1E1656, #ffffff, Small, Religious, Average, NW,0
+80,10,West Coast, mid, Pepperdine, PP, PEPP, #EE7624, #ffffff, Small, Engineering, Party, NW,0
+81,9,Western Athletic, mid, New Mexico St, NMS, NM ST, #861F41, #000000, Average, Arts, High, SW,2
+82,9,Western Athletic, mid, Arizona St, ASU, ARI ST, #FFC627, #8C1D40, Large, Arts, Party, SW,5
+83,9,Western Athletic, mid, Oregon St, OSU, OREG ST, #DC4405, #000000, Large, Engineering, Average, NW,1
+84,9,Western Athletic, mid, Seattle, SEA, SEA, #AA0000, #000000, Small, Engineering, Party, NW,0
+85,9,Western Athletic, mid, San Diego, SD, SANDIEGO, #FFC425, #000000, Average, Religious, Average, SW,0
+86,9,Western Athletic, mid, Boise St, BO, BOISE, #D64309, #ffffff, Large, Engineering, Party, NW,0
+87,9,Western Athletic, mid, Fresno St, FR, FRESNO, #DB0032, #ffffff, Large, Arts, Average, SW,0
+88,9,Western Athletic, mid, New Mexico, NM, NEW MEX, #BA0C2F, #ffffff, Large, Engineering, Average, SW,2
+89,12,Big Sky, low, Grand Canyon, GC, GRAND, #522398, #000000, Large, Religious, Party, SW,0
+90,12,Big Sky, low, Utah Valley, UV, UVALLEY, #275D38, #000000, Large, Arts, Average, NW,0
+91,12,Big Sky, low, Irvine, IR, IRVINE, #FFC72C, #000000, Large, Engineering, High, SW,0
+92,12,Big Sky, low, South Dakota St, SDS, S DAKOTA, #0033A0, #ffffff, Average, Arts, Average, NC,0
+93,12,Big Sky, low, Weber St, WE, WEBER, #4B2682, #ffffff, Large, Arts, Average, NW,0
+94,12,Big Sky, low, Riverside, RI, RIVER, #F1AB00, #000000, Large, Engineering, Party, SW,0
+95,12,Big Sky, low, Wyoming, WY, WYOM, #492F24, #ffffff, Average, Religious, Average, NC,0
+96,12,Big Sky, low, North Dakota St, NDS, N DKTA, #0A5640, #ffffff, Average, Engineering, Average, NC,0
+97,13,SWAC, low, Northern Colo., NC, N COLO, #F6B000, #000000, Small, Engineering, Average, NW,0
+98,13,SWAC, low, Tarleton St, TST, TARLT, #5A2B81, #ffffff, Average, Arts, Party, SC,0
+99,13,SWAC, low, Southern Utah, SOU, S UTAH, #C41425, #000000, Average, Arts, Average, NW,0
+100,13,SWAC, low, Eastern Wash., EW, E WASH, #A10022, #ffffff, Average, Arts, Party, NW,0
+101,13,SWAC, low, San Jose St, SJS, SJST, #0055A2, #ffffff, Large, Engineering, Party, SW,0
+102,13,SWAC, low, Northern Ariz., NA, N ARIZ, #FFD200, #ffffff, Large, Religious, Party, SW,0
+103,13,SWAC, low, Sacramento St, SS, SAC ST, #00563f, #000000, Large, Engineering, Party, NW,0
+104,13,SWAC, low, Portland St, PST, PRTL ST, #154734, #ffffff, Average, Religious, Average, NW,0
+105,11,Mountain West, mid, Utah, U, UTAH, #CC0000, #ffffff, Average, Arts, High, NW,5
+106,11,Mountain West, mid, Colorado, C, COL, #CFB87C, #000000, Average, Engineering, Party, NW,3
+107,11,Mountain West, mid, Colorado St, CSU, COL ST, #006A4D, #000000, Large, Arts, Party, NW,2
+108,11,Mountain West, mid, San Diego St, SDS, SD ST, #A6192E, #000000, Large, Engineering, Average, SW,4
+109,11,Mountain West, mid, Utah St, USU, UTAH ST, #8A8D8F, #ffffff, Large, Arts, Average, NW,1
+110,11,Mountain West, mid, UNLV, UNLV, UNLV, #CF0A2C, #000000, Average, Religious, High, SW,1
+111,11,Mountain West, mid, Nevada, N, NEV, #003366, #ffffff, Average, Engineering, Average, SW,4
+112,11,Mountain West, mid, Air Force, AF, AIRF, #003087, #ffffff, Small, Religious, High, SW,0
+113,15,Sun Belt, mid, Houston, H, HOU, #C92A39, #ffffff, Large, Arts, Average, SC,13
+114,15,Sun Belt, mid, SMU, SMU, SMU, #0033A0, #C8102E, Small, Religious, Party, SC,4
+115,15,Sun Belt, mid, Abilene Christian, AC, ABCHRI, #4F2170, #ffffff, Small, Religious, Average, SC,0
+116,15,Sun Belt, mid, Stephen F Austin, SFA, SFA, #613393, #ffffff, Average, Arts, Party, SC,0
+117,15,Sun Belt, mid, Texas State, TS, TEX ST, #501214, #ffffff, Large, Engineering, Party, SC,0
+118,15,Sun Belt, mid, UTEP, UTEP, UTEP, #FF8200, #000000, Large, Engineering, Party, SC,0
+119,15,Sun Belt, mid, Old Dominion, OD, OLDDOM, #92C1E9, #ffffff, Average, Arts, High, MA,0
+120,15,Sun Belt, mid, Coastal Carolina, CC, CO CAR, #006F71, #000000, Small, Arts, Average, SE,0
+121,16,Big West, low, Fullerton, F, FULLER, #DC8218, #000000, Large, Arts, Party, SW,0
+122,16,Big West, low, Hawaii, HA, HAWAII, #024731, #000000, Average, Engineering, Average, SW,0
+123,16,Big West, low, Long Beach St, LB, L BEACH, #FFC72A, #000000, Large, Arts, Party, SW,0
+124,16,Big West, low, Santa Barbara, SB, S BARB, #003660, #ffffff, Average, Engineering, Party, SW,0
+125,16,Big West, low, UC Davis, DV, DAVIS, #B3A369, #ffffff, Large, Engineering, Average, SW,0
+126,16,Big West, low, Bakersfield, BK, BAKERS, #003594, #ffffff, Small, Arts, Party, SW,0
+127,16,Big West, low, Pacific, PC, PACIF, #E35205, #000000, Small, Arts, Average, SW,0
+128,16,Big West, low, Cal Poly, CP, CALPOL, #003831, #ffffff, Average, Engineering, High, SW,0
+129,17,Missouri Valley, mid, Loyola Chicago, LC, LOY CHI, #922247, #ffffff, Average, Arts, Average, GL,3
+130,17,Missouri Valley, mid, Missouri St, MO, MO ST, #5E0009, #ffffff, Large, Engineering, Party, SC,3
+131,17,Missouri Valley, mid, Drake, DR, DRAKE, #004477, #ffffff, Small, Arts, Average, NC,3
+132,17,Missouri Valley, mid, Bradley, BR, BRAD, #A50000, #ffffff, Small, Arts, Party, GL,3
+133,17,Missouri Valley, mid, UNI, UNI, UNI, #4B116F, #ffffff, Average, Engineering, Average, NC,3
+134,17,Missouri Valley, mid, Indiana St, IN, INDY ST, #0142BC, #ffffff, Average, Arts, Party, GL,3
+135,17,Missouri Valley, mid, Illinois St, IST, ILL ST, #CE1126, #000000, Large, Engineering, Average, GL,3
+136,17,Missouri Valley, mid, Wichita St, WC, WICH ST, #FFCD00, #000000, Average, Religious, Average, SC,6
+137,18,Big 12, power, Baylor, B, BAYLOR, #154734, #FFB81C, Average, Religious, Average, SC,14
+138,18,Big 12, power, Kansas, K, KANSAS, #0051BA, #ffffff, Large, Arts, Average, SC,32
+139,18,Big 12, power, Texas Tech, TT, TEX TECH, #CC0000, #000000, Large, Engineering, Average, SC,15
+140,18,Big 12, power, Texas, T, TEXAS, #BF5700, #ffffff, Large, Arts, Party, SC,17
+141,18,Big 12, power, Oklahoma, OU, OKLA, #841617, #ffffff, Large, Engineering, Average, SC,10
+142,18,Big 12, power, Oklahoma St, OSU, OK ST, #FF7300, #000000, Large, Religious, Party, SC,7
+143,18,Big 12, power, TCU, TCU, TCU, #4D1979, #ffffff, Small, Religious, Average, SC,7
+144,18,Big 12, power, Kansas St, KSU, KSTATE, #512888, #ffffff, Average, Arts, Average, SC,7
+145,19,American Athletic, mid, Memphis, M, MEM, #003087, #ffffff, Average, Arts, Average, SE,15
+146,19,American Athletic, mid, Tulane, TL, TULANE, #006747, #ffffff, Average, Engineering, Party, SE,0
+147,19,American Athletic, mid, Southern Ill., SI, SO ILL, #720000, #ffffff, Average, Engineering, Average, GL,0
+148,19,American Athletic, mid, Arkansas St, AST, ARK ST, #CC092F, #000000, Average, Engineering, Party, SC,0
+149,19,American Athletic, mid, East Carolina, EC, E CAR, #592A8A, #ffffff, Large, Arts, Average, SE,0
+150,19,American Athletic, mid, Winthrop, WP, WINTH, #660000, #ffffff, Small, Religious, Party, SE,1
+151,19,American Athletic, mid, Tulsa, TU, TULSA, #002D72, #ffffff, Small, Arts, Average, SC,1
+152,19,American Athletic, mid, South Fla., SF, SO FLA, #006747, #ffffff, Large, Arts, Party, SE,0
+153,20,Big South, mid, Arkansas, AR, ARK, #9D2235, #ffffff, Large, Engineering, Party, SC,12
+154,20,Big South, mid, Texas A&M, A&M, TEX AM, #500000, #ffffff, Large, Engineering, Average, SC,8
+155,20,Big South, mid, North Texas, NT, N TEX, #00853E, #ffffff, Large, Arts, Party, SC,0
+156,20,Big South, mid, Longwood, LW, LONGW, #041E42, #ffffff, Small, Arts, Average, MA,0
+157,20,Big South, mid, Missouri, MZ, MIZZOU, #F1B82D, #000000, Large, Arts, Party, SC,0
+158,20,Big South, mid, Texas Southern, TS, TEX SO, #6F263D, #ffffff, Small, Arts, Party, SC,0
+159,20,Big South, mid, Nebraska, NE, NEB, #E41C38, #ffffff, Large, Engineering, Average, SC,2
+160,20,Big South, mid, UNC Asheville, NCA, NC-ASH, #003DA5, #ffffff, Small, Engineering, Average, SE,0
+161,21,Heartland, mid, Xavier, X, XAVIER, #9EA2A2, #000000, Small, Religious, Average, GL,7
+162,21,Heartland, mid, Cincinnati, CN, CINCY, #E00122, #000000, Large, Engineering, Average, GL,8
+163,21,Heartland, mid, Oakland, OA, OAKL, #B59A57, #000000, Average, Engineering, Average, GL,0
+164,21,Heartland, mid, Cleveland St, CL, CLE ST, #006A4D, #ffffff, Average, Arts, Average, GL,0
+165,21,Heartland, mid, Youngstown St, YS, YOUNG, #C8102E, #ffffff, Average, Arts, Average, GL,0
+166,21,Heartland, mid, NIU, NI, NIU, #BA0C2F, #ffffff, Average, Engineering, Party, GL,0
+167,21,Heartland, mid, Western Mich, WM, W MICH, #F1C500, #ffffff, Large, Engineering, Average, GL,0
+168,21,Heartland, mid, Central Mich, CM, C MICH, #6A0032, #ffffff, Average, Arts, Party, GL,0
+169,22,Mid-American, mid, Toledo, TO, TOLEDO, #15397F, #FFDA00, Average, Engineering, Average, GL,1
+170,22,Mid-American, mid, Ohio, OH, OHIO, #00694E, #ffffff, Average, Arts, Average, GL,2
+171,22,Mid-American, mid, Akron, AK, AKRON, #041E42, #ffffff, Average, Engineering, Party, GL,1
+172,22,Mid-American, mid, Kent St, KS, KENT S, #EAAB00, #000000, Large, Arts, Party, GL,1
+173,22,Mid-American, mid, Miami (OH), MoO, M OHIO, #B61E2E, #000000, Average, Arts, Average, GL,0
+174,22,Mid-American, mid, Bowling Green, BG, BGREEN, #FE5000, #ffffff, Average, Arts, Average, GL,0
+175,22,Mid-American, mid, Ball St, BST, BALLST, #BA0C2F, #ffffff, Average, Arts, Party, GL,0
+176,22,Mid-American, mid, Eastern Mich, EMU, E MICH, #046A38, #ffffff, Average, Engineering, Average, GL,0
+177,23,Big Ten, power, Purdue, PU, PURD, #CEB888, #000000, Large, Engineering, Average, GL,5
+178,23,Big Ten, power, Illinois, IL, ILLINI, #E84A27, #ffffff, Large, Arts, Average, GL,17
+179,23,Big Ten, power, Michigan St, MSU, MICH ST, #18453B, #ffffff, Large, Engineering, Party, GL,25
+180,23,Big Ten, power, Wisconsin, W, WISC, #C4012F, #000000, Large, Engineering, Average, NC,15
+181,23,Big Ten, power, Ohio St, OSU, OSU, #BB0000, #ffffff, Large, Arts, Average, GL,20
+182,23,Big Ten, power, Iowa, IA, IOWA, #FCD116, #000000, Large, Arts, Party, NC,13
+183,23,Big Ten, power, Indiana, IU, INDY, #990000, #ffffff, Large, Arts, Party, GL,26
+184,23,Big Ten, power, Michigan, MI, MICH, #FFCB05, #ffffff, Large, Engineering, High, GL,17
+185,24,Ohio Valley, mid, Murray St, MR, MURRAY, #ECAC00, #ffffff, Small, Engineering, Average, MA,1
+186,24,Ohio Valley, mid, Creighton, CR, CREIGH, #005CA9, #ffffff, Small, Arts, Average, SC,7
+187,24,Ohio Valley, mid, Saint Louis, SL, ST LOUI, #FCB514, #000000, Average, Arts, Average, SC,1
+188,24,Ohio Valley, mid, Dayton, D, DAYTON, #CE1141, #ffffff, Average, Engineering, Average, GL,4
+189,24,Ohio Valley, mid, Wright St, WR, WRIGHT, #026937, #ffffff, Average, Engineering, Party, GL,0
+190,24,Ohio Valley, mid, Tennessee Tech, TNT, TENN T, #4F2984, #ffffff, Average, Engineering, Average, SE,0
+191,24,Ohio Valley, mid, Northern Ky, NK, N KY, #FFC72C, #000000, Large, Arts, Party, MA,0
+192,24,Ohio Valley, mid, La Salle, LS, LA SAL, #003366, #ffffff, Small, Religious, Party, MA,0
+193,25,Southland, mid, West Virginia, WV, W VIRG, #EAAA00, #ffffff, Large, Engineering, Party, MA,10
+194,25,Southland, mid, Liberty, LI, LIB, #002D62, #ffffff, Large, Arts, Average, MA,0
+195,25,Southland, mid, Morehead St, MH, MOREH, #005EB8, #000000, Small, Arts, Party, MA,1
+196,25,Southland, mid, App State, AP, APP ST, #FFCC00, #000000, Average, Arts, Party, SE,0
+197,25,Southland, mid, Marshall, M, MARSH, #00B140, #000000, Small, Engineering, Average, MA,0
+198,25,Southland, mid, Eastern Ky, EK, E KY, #4C151E, #ffffff, Average, Arts, Average, MA,0
+199,25,Southland, mid, Austin Peay, AP, A PEAY, #BA0C2F, #ffffff, Average, Arts, Party, SE,0
+200,25,Southland, mid, Kennesaw St, KN, KENN ST, #FDBB30, #000000, Large, Arts, Party, SE,0
+201,26,America East, low, Belmont, BE, BELM, #002469, #ffffff, Small, Religious, Average, SE,0
+202,26,America East, low, Norfolk St, NO, NORFOL, #007A53, #ffffff, Small, Arts, Party, MA,0
+203,26,America East, low, Charlotte, CLT, CLT, #046A38, #ffffff, Large, Engineering, Average, SE,0
+204,26,America East, low, Gardner-Webb, GW, GWEBB, #A6192E, #000000, Small, Religious, Party, SE,0
+205,26,America East, low, Rice, R, RICE, #00205B, #ffffff, Small, Engineering, High, SC,0
+206,26,America East, low, Troy, TR, TROY, #6D0017, #ffffff, Average, Engineering, Party, SE,0
+207,26,America East, low, James Madison, JM, JAMESM, #450084, #ffffff, Average, Arts, Average, MA,0
+208,26,America East, low, Charleston, CH, CHLSTN, #76232F, #ffffff, Small, Engineering, Average, SE,0
+209,27,Colonial, mid, Penn St, PST, PENNST, #041E42, #ffffff, Large, Engineering, Party, MA,2
+210,27,Colonial, mid, Rutgers, RG, RUTG, #CC0033, #000000, Large, Engineering, Party, MA,1
+211,27,Colonial, mid, Temple, TU, TEMPLE, #9D2235, #ffffff, Large, Arts, Average, MA,6
+212,27,Colonial, mid, Delaware, UD, DELA, #00539F, #ffffff, Average, Arts, Average, MA,0
+213,27,Colonial, mid, Drexel, DU, DREXEL, #FFC600, #000000, Average, Arts, Average, MA,0
+214,27,Colonial, mid, Saint Joseph's, SJ, STJSPH, #9E1B32, #000000, Small, Religious, Average, MA,4
+215,27,Colonial, mid, Penn, P, PENN, #990000, #ffffff, Average, Arts, High, MA,2
+216,27,Colonial, mid, Duqqquense, DQ, DUQUEN, #D31245, #ffffff, Small, Religious, Average, MA,0
+217,28,Atlantic 10, mid, Davidson, DV, DVDSON, #AC1A2F, #ffffff, Small, Arts, High, SE,2
+218,28,Atlantic 10, mid, VCU, VCU, VCU, #FFB300, #000000, Large, Arts, Party, MA,5
+219,28,Atlantic 10, mid, Virginia Tech, VT, VA TECH, #630031, #ffffff, Large, Engineering, Average, MA,4
+220,28,Atlantic 10, mid, Towson, TW, TOWSON, #FFCC00, #000000, Average, Arts, Average, MA,0
+221,28,Atlantic 10, mid, Richmond, RM, RICHMD, #C32032, #ffffff, Small, Arts, Average, MA,0
+222,28,Atlantic 10, mid, Maryland, UMD, MARYL, #E03A3E, #000000, Large, Engineering, Average, MA,10
+223,28,Atlantic 10, mid, George Mason, GMU, G MASON, #006633, #ffffff, Average, Arts, Average, MA,2
+224,28,Atlantic 10, mid, Rhode Island, URI, RHODE, #68ABE8, #ffffff, Small, Arts, Average, NE,0
+225,31,Patriot League, power, Iowa St, ISU, IOWAST, #F1BE48, #000000, Large, Arts, Party, NC,0
+226,31,Patriot League, power, Depaul, DP, DEPAUL, #054696, #ffffff, Average, Engineering, Average, GL,0
+227,29,The Summit League, low, Oral Roberts, ORU, ORAL R, #CFB67C, #ffffff, Small, Religious, Party, SC,0
+228,31,Patriot League, power, Butler, B, BUTLER, #13294B, #ffffff, Small, Arts, Average, GL,10
+229,29,The Summit League, low, Valporaiso, VL, VALPO, #381E0E, #ffffff, Small, Religious, Average, GL,0
+230,29,The Summit League, low, Western Ill., WIL, W ILL, #663399, #ffffff, Small, Arts, Party, GL,0
+231,29,The Summit League, low, Evansville, EV, EVAN, #F36F21, #ffffff, Small, Religious, Average, GL,0
+232,29,The Summit League, low, Omaha, OMH, OMAHA, #D71920, #000000, Average, Engineering, Average, SC,0
+233,31,Patriot League, power, Marquette, MQ, MARQ, #FFCC00, #ffffff, Average, Arts, Average, NC,9
+234,31,Patriot League, power, Notre Dame, ND, NOTRED, #0C2340, #ffffff, Average, Engineering, High, GL,10
+235,31,Patriot League, power, Northwestern, NW, NWSTRN, #4E2A84, #ffffff, Average, Arts, High, NC,1
+236,31,Patriot League, power, Minnesota, MN, MINN, #7A0019, #ffffff, Large, Engineering, Average, NC,6
+237,29,The Summit League, low, Denver, DE, DENVER, #8B6F4B, #ffffff, Small, Arts, Average, NW,0
+238,31,Patriot League, power, Idaho, ID, IDAHO, #808080, #ffffff, Average, Arts, Average, NW,0
+239,29,The Summit League, low, Holy Cross, HC, HOLY C, #602D89, #ffffff, Small, Religious, High, NE,0
+240,30,Atlantic Sun, low, Maine, MA, MAINE, #B0D7FF, #000000, Average, Engineering, Average, NE,0
+241,29,The Summit League, low, Detroit Mercy, DM, DETMER, #A6093D, #ffffff, Small, Religious, Party, GL,0
+242,30,Atlantic Sun, low, Monmouth, MM, MONMOU, #041E42, #ffffff, Small, Arts, High, MA,0
+243,30,Atlantic Sun, low, Wofford, WF, WOFF, #886E4C, #000000, Small, Religious, Average, SE,0
+244,30,Atlantic Sun, low, Navy, NV, NAVY, #C5B783, #ffffff, Small, Engineering, Average, MA,0
+245,30,Atlantic Sun, low, Fla. Atlantic, FA, FL ATL, #003366, #ffffff, Average, Arts, Party, SE,0
+246,30,Atlantic Sun, low, Howard, HW, HOWARD, #003A63, #ffffff, Small, Arts, Average, MA,0
+247,30,Atlantic Sun, low, FGCU, FGC, FGCU, #00794C, #ffffff, Average, Arts, Party, SE,1
+248,30,Atlantic Sun, low, UT Arlington, ARL, ARLING, #F58025, #ffffff, Large, Engineering, Party, SC,0
+249,32,Horizon, low, Montana St, MST, MNT ST, #00205B, #ffffff, Average, Engineering, Party, NC,0
+250,32,Horizon, low, Montana, MT, MNTANA, #660033, #ffffff, Small, Arts, Average, NC,0
+251,32,Horizon, low, South Dakota, SD, SO DAKO, #AD0000, #ffffff, Average, Arts, Average, NC,0
+252,32,Horizon, low, Dixie St, DS, DIX ST, #BA1C21, #ffffff, Average, Arts, Party, NW,0
+253,32,Horizon, low, Milwaukee, MW, MILW, #FFBD00, #000000, Large, Engineering, Average, NC,0
+254,32,Horizon, low, Green Bay, GB, GREENB, #006747, #ffffff, Average, Arts, Average, NC,0
+255,32,Horizon, low, Bucknell, BN, BUCKN, #EF5B0C, #ffffff, Small, Arts, High, MA,0
+256,32,Horizon, low, Idaho St, IST, ID ST, #F47920, #000000, Average, Arts, Party, NW,0

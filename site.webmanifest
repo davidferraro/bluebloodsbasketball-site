@@ -1,0 +1,14 @@
+{
+  "name": "Blue Bloods: College Basketball Simulator",
+  "short_name": "Blue Bloods",
+  "icons": [
+    {
+      "src": "img/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#fafafa",
+  "background_color": "#fafafa",
+  "display": "standalone"
+}
